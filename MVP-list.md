@@ -3,9 +3,9 @@
 ## 1. Hosting on Heroku
 
 ## 2. Sign up, sign in, demo account navigation
-* Users will be able to create a new account.
-* Users will be able to sign in and out of their accounts.
-* Users will be able to navigate the site from a demo account.
+### * Users will be able to create a new account.
+### * Users will be able to sign in and out of their accounts.
+### * Users will be able to navigate the site from a demo account.
 
 ## 3. Listings
 ### * Users will be able to create/view/update/delete listings of their properties.
