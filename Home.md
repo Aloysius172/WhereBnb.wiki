@@ -3,7 +3,7 @@
 
 [Where Bnb Link]( )
 
-* [MVP list]( )
+* [MVP list](https://github.com/Aloysius172/WhereBnb/wiki/MVP-list)
 * [Schema]( )
 * [Sample State]( )
 * [Frontend Routes and Components]( )
