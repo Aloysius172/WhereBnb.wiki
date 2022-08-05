@@ -10,5 +10,15 @@
 | `updated_at`      | datetime      | not null                  |
 
 ## listings
+| **column name**   | **data type** | **details**            |
+|-------------------|---------------|------------------------|
+| `id`              | integer       | not null, primary_key, |
+| `title`           | string        | not null, indexed      |
+| `reserved_status` | boolean       | not null               |
+| `owner_id`        | integer       | not null, indexed      |
+| `description`     | text          | not null               |
+| `reserver_id`     | integer       | not null               |
+| `created_at`      | datetime      | not null               |
+| `updated_at`      | datetime      | not null               |
 
 
