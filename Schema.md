@@ -32,3 +32,14 @@
 | `created_at`        | datetime      | not null    |
 | `updated_at`        | datetime      | not null    |
 
+## reviews
+
+| column name           | data type | details                        |
+|-----------------------|-----------|--------------------------------|
+| `id`                  | integer   | not null, primary key          |
+| `reviewer_id`         | integer   | not null, foreign key          |
+| `reviewed_listing_id` | integer   | not null, indexed, foreign key |
+| `body`                | text      | not null                       |
+| `created_at`          | datetime  | not null                       |
+| `updated_at`          | datetime  | not null                       |
+
