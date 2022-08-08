@@ -17,7 +17,6 @@
 | `reserved_status` | boolean       | not null               |
 | `owner_id`        | integer       | not null, indexed      |
 | `description`     | text          | not null               |
-| `reserver_id`     | integer       | not null               |
 | `created_at`      | datetime      | not null               |
 | `updated_at`      | datetime      | not null               |
 
