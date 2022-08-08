@@ -9,7 +9,9 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-index on `username`, `email`, `session_token`
+index on `username`, unique: true
+index on `email`, unique: true
+index on `session_token`, unique: true
 
 
 ## listings
@@ -23,17 +25,28 @@ index on `username`, `email`, `session_token`
 | `created_at`      | datetime      | not null               |
 | `updated_at`      | datetime      | not null               |
 
+index on `title`
+index on `owner_id`
+`owner_id` references users
+
+
+
 ## reservations
 
 | **column name**     | **data type** | **details** |
 |---------------------|---------------|-------------|
 | `id`                | integer       | not null, primary key    |
-| `listing_id`        | integer       | not null, foreign key    |
+| `listing_id`        | integer       | not null, indexed, foreign key    |
 | `reserver_id`       | integer       | not null, foreign key    |
 | `reservation_start` | datetime      | not null    |
 | `reservation_end`   | datetime      | not null    |
 | `created_at`        | datetime      | not null    |
 | `updated_at`        | datetime      | not null    |
+
+index on `listing_id`
+`listing_id` references listings
+`reserver_id` references users
+
 
 ## reviews
 
@@ -45,4 +58,9 @@ index on `username`, `email`, `session_token`
 | `body`                | text      | not null                       |
 | `created_at`          | datetime  | not null                       |
 | `updated_at`          | datetime  | not null                       |
+
+index on `reviewed_listing_id` 
+`reviewer_id` references users
+`reviewed_listing_id` references listings
+
 
