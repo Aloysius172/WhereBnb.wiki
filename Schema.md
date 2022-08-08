@@ -9,9 +9,9 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-index on `username`, unique: true
-index on `email`, unique: true
-index on `session_token`, unique: true
+* index on `username`, unique: true
+* index on `email`, unique: true
+* index on `session_token`, unique: true
 
 
 ## listings
@@ -25,9 +25,9 @@ index on `session_token`, unique: true
 | `created_at`      | datetime      | not null               |
 | `updated_at`      | datetime      | not null               |
 
-index on `title`
-index on `owner_id`
-`owner_id` references users
+* index on `title`
+* index on `owner_id`
+* `owner_id` references users
 
 
 
@@ -43,9 +43,9 @@ index on `owner_id`
 | `created_at`        | datetime      | not null    |
 | `updated_at`        | datetime      | not null    |
 
-index on `listing_id`
-`listing_id` references listings
-`reserver_id` references users
+* index on `listing_id`
+* `listing_id` references listings
+* `reserver_id` references users
 
 
 ## reviews
@@ -59,8 +59,8 @@ index on `listing_id`
 | `created_at`          | datetime  | not null                       |
 | `updated_at`          | datetime  | not null                       |
 
-index on `reviewed_listing_id` 
-`reviewer_id` references users
-`reviewed_listing_id` references listings
+* index on `reviewed_listing_id` 
+* `reviewer_id` references users
+* `reviewed_listing_id` references listings
 
 
