@@ -9,6 +9,9 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
+index on `username`, `email`, `session_token`
+
+
 ## listings
 | **column name**   | **data type** | **details**            |
 |-------------------|---------------|------------------------|
