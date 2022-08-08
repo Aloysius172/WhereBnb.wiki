@@ -20,4 +20,15 @@
 | `created_at`      | datetime      | not null               |
 | `updated_at`      | datetime      | not null               |
 
+## reservations
+
+| **column name**     | **data type** | **details** |
+|---------------------|---------------|-------------|
+| `id`                | integer       | not null    |
+| `listing_id`        | integer       | not null    |
+| `reserver_id`       | integer       | not null    |
+| `reservation_start` | datetime      | not null    |
+| `reservation_end`   | datetime      | not null    |
+| `created_at`        | datetime      | not null    |
+| `updated_at`        | datetime      | not null    |
 
