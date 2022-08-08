@@ -12,6 +12,10 @@
 * index on `username`, unique: true
 * index on `email`, unique: true
 * index on `session_token`, unique: true
+*  `has_many reviews_made`
+*  `has_many listings`
+*  `has_many reservations`
+
 
 
 ## listings
@@ -28,10 +32,14 @@
 * index on `title`
 * index on `owner_id`
 * `owner_id` references users
+*  `has_many reviews`
+*  `belongs_to owner`
+*  `has_many reservations`
 
 
 
-## reservations
+
+## reservation
 
 | **column name**     | **data type** | **details** |
 |---------------------|---------------|-------------|
@@ -46,6 +54,9 @@
 * index on `listing_id`
 * `listing_id` references listings
 * `reserver_id` references users
+*  `belongs_to reserver`
+*  `has_one listing`
+
 
 
 ## reviews
@@ -62,5 +73,7 @@
 * index on `reviewed_listing_id` 
 * `reviewer_id` references users
 * `reviewed_listing_id` references listings
+* `belongs_to reserver`
+* `belongs_to listing`
 
 
