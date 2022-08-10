@@ -19,4 +19,7 @@
 * `GET /api/listings/:id` - Listing
 
 ## reviews
-* `POST /api/reviews` -
+* `GET /api/reviews/` - Index of reviews 
+* `POST /api/reviews` - post a review
+* `PATCH /api/reviews/:id` - Edit Review
+* `DELETE /api/reviews/:id` - Delete review
