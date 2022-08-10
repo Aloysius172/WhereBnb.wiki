@@ -9,3 +9,7 @@
 * `GET /api/users/:id` - User (show) profile
 * `POST /api/users` - Sign Up
 * `PATCH /api/user/:id` - Edit profile information
+
+## session
+* `GET /api/session` - Sign in 
+* `DELETE /api/session` - Sign out
