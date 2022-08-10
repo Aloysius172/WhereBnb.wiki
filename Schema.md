@@ -19,15 +19,18 @@
 
 
 ## listings
-| **column name**   | **data type** | **details**            |
-|-------------------|---------------|------------------------|
-| `id`              | integer       | not null, primary_key, |
-| `title`           | string        | not null, indexed      |
-| `reserved_status` | boolean       | not null               |
-| `owner_id`        | integer       | not null, indexed, foreign key      |
-| `description`     | text          | not null               |
-| `created_at`      | datetime      | not null               |
-| `updated_at`      | datetime      | not null               |
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `title`           | string    | not null, indexed              |
+| `reserved_status` | boolean   | not null                       |
+| `owner_id`        | integer   | not null, indexed, foreign key |
+| `description`     | text      | not null                       |
+| `rooms`           | integer   | not null                       |
+| `longitude`       | float     | not null                       |
+| `latitude`        | float     | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
 * index on `title`
 * index on `owner_id`
