@@ -6,6 +6,6 @@
 * [MVP list](https://github.com/Aloysius172/WhereBnb/wiki/MVP-list)
 * [Schema](https://github.com/Aloysius172/WhereBnb/wiki/Schema)
 * [Sample State]( https://github.com/Aloysius172/WhereBnb/wiki/Sample-State )
-* [Frontend Routes and Components]( )
+* [Frontend Routes and Components]( https://github.com/Aloysius172/WhereBnb/wiki/Frontend-Routes-and-Components )
 * [Backend]( )
 
