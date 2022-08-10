@@ -11,5 +11,12 @@
 * `PATCH /api/user/:id` - Edit profile information
 
 ## session
-* `GET /api/session` - Sign in 
+* `POST /api/session` - Sign in 
 * `DELETE /api/session` - Sign out
+
+## listings
+* `GET /api/listings` - Listings index(filterable by search)
+* `GET /api/listings/:id` - Listing
+
+## reviews
+* `POST /api/reviews` -
