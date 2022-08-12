@@ -1,6 +1,6 @@
 * `/`
    * `Splash`
-   *listings index
+   * listings index
 * `/login`
    * `Session Form`
 * `/signup`
