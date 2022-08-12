@@ -11,9 +11,9 @@
 * `/listings/:listingsId`
    * listing show page
 * `/reviews/new`
-   *review form
+   * review form
 * `/reviews/:reviewId`
-   *review show
+   * review show
 * `/reviews/:reviewId/edit`
-   *edit review form
+   * edit review form
 
