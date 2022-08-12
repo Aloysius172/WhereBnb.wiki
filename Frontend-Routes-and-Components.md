@@ -7,7 +7,7 @@
    * `Session Form`
 * `/users/:userId`
    * user profile
-   *listings index
+   * listings index
 * `/listings/:listingsId`
    * listing show page
 * `/reviews/new`
