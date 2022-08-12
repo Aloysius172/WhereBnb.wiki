@@ -1,4 +1,4 @@
-`{
+```js {
   entities: {
     users:{
       1:{
@@ -80,4 +80,4 @@
     form: ["Can not submit with blank field"]
   }
 
-}`
+}```
