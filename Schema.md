@@ -1,4 +1,4 @@
-## users
+## `users`
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary_key     |
@@ -18,7 +18,7 @@
 
 
 
-## listings
+## `listings`
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
@@ -42,7 +42,7 @@
 
 
 
-## reservation
+## `reservation`
 
 | **column name**     | **data type** | **details** |
 |---------------------|---------------|-------------|
@@ -62,7 +62,7 @@
 
 
 
-## reviews
+## `reviews`
 
 | column name           | data type | details                        |
 |-----------------------|-----------|--------------------------------|
