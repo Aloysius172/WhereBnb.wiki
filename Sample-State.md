@@ -13,7 +13,7 @@
         username: bob149,
         sessionToken: 951413,
         passwordDigest: starwars7777779%
-      }
+      },
 
       31:{
         id: 31, 
@@ -28,7 +28,7 @@
         id: 7,
         ownerId: 1,
         reservedStatus: true
-      }
+      },
 
       17:{
         id: 17,
