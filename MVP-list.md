@@ -1,5 +1,5 @@
 # MVP list
-WhereBnb is a clone of AirBnb, an application that allows users to reserve lodging accommodations with a host. Users may be review their stay afterward for future users to see.
+WhereBnb is a clone of AirBnb, an application that allows users to reserve lodging accommodations with a host. Users may review their stay afterward for future users to see.
 ## 1. Hosting on Heroku
 
 ## 2. Sign up, sign in, demo account navigation
