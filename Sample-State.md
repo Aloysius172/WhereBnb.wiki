@@ -4,66 +4,76 @@
       1:{
         id: 1
         username: alo172
-        sessionToken:314159
-        passwordDigest: password12233$
+        session_token:314159
+        password_digest: password12233$
       },
 
       12:{
         id: 12, 
         username: bob149,
-        sessionToken: 951413,
-        passwordDigest: starwars7777779%
-      },
+        session_token: 951413,
+        password_digest: starwars7777779%
+      }
 
       31:{
         id: 31, 
         username: billy999,
-        sessionToken: 646718,
-        passwordDigest: kakarot1919&
+        session_token: 646718,
+        password_digest: kakarot1919&
       }
     },
 
     listings:{
       7:{ 
         id: 7,
-        ownerId: 1,
-        reservedStatus: true
-      },
+        owner_id: 1,
+        reserved_status: true
+      }
 
       17:{
         id: 17,
-        ownerId: 31,
-        reservedStatus: true
+        owner_id: 31,
+        reserved_status: true
       }
     },
 
     reservations:{
       3:{ 
         Id: 3, 
-        listingId: 7,
-        reserverId: 12, 
-        reservationStatus: true,
+        listing_id: 7,
+        reserver_id: 12, 
+        reservation_status: true,
         longitude: ,
         latitude: ,
-        reservationStart: 09/09/2022,
-        ReservationEnd: 09/16/2022
+        reservation_start: 09/09/2022,
+        reservation_end: 09/16/2022
       },
 
       6:{ 
-        Id: 6, 
-        listingId: 17,
-        reserverId: null, 
-        reservationStatus: true,
+        id: 6, 
+        listing_id: 17,
+        reserver_id: null, 
+        reservation_status: true,
         longitude: ,
         latitude: ,
-        reservationStart: 12/25/2022,
-        reservationEnd: 01/02/2022
+        reservation_start: 12/25/2022,
+        reservation_end: 01/02/2022
       }
     },
 
-    reviews:{ 
-    
-
+    reviews:{
+      34: {
+        id: 34,
+        reviewer_id: 19,
+        reviewed_listing_id: 29,
+        body: "this was the best treehouse I have ever stayed in!" 
+      }
+      47: {
+        id: 47,
+        reviewer_id: 27,
+        reviewed_listing_id: 8,
+        body: "Creepy at night :("
+      }
 
     },
   }
