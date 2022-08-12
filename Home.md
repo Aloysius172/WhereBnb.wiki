@@ -1,5 +1,5 @@
 # Where Bnb Design Documents
-
+Welcome to the WhereBnb Wiki
 
 [Where Bnb Link]( )
 
