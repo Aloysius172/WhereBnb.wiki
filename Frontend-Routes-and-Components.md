@@ -6,14 +6,14 @@
 * `/signup`
    * `Session Form`
 * `/users/:userId`
-   * user profile
-   * listings index
+   * `user profile`
+   * `listings index`
 * `/listings/:listingsId`
-   * listing show page
+   * `listing show page`
 * `/reviews/new`
-   * review form
+   * `review form`
 * `/reviews/:reviewId`
-   * review show
+   * `review show`
 * `/reviews/:reviewId/edit`
-   * edit review form
+   * `edit review form`
 
