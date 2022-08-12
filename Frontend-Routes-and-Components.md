@@ -1,6 +1,15 @@
 * `/`
-> * `Splash`
+   * `Splash`
 * `/login`
-> * `Session Form`
+   * `Session Form`
 * `/signup`
-> * `Session Form`
+   * `Session Form`
+
+
+* `/`
+   * `Home`
+* `/sign in`
+   * `SessionForm`
+* `/sign up`
+    * `SessionForm`
+* `/users/:userId
