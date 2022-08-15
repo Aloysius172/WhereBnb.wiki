@@ -2,9 +2,9 @@
   entities: {
     users:{
       1:{
-        id: 1
-        username: alo172
-        sessionToken:314159
+        id: 1,
+        username: alo172,
+        sessionToken:314159,
         passwordDigest: password12233$
       },
 
