@@ -13,7 +13,7 @@
         username: bob149,
         sessionToken: 951413,
         passwordDigest: starwars7777779%
-      }
+      },
 
       31:{
         id: 31, 
@@ -28,7 +28,7 @@
         id: 7,
         ownerId: 1,
         reservedStatus: true
-      }
+      },
 
       17:{
         id: 17,
@@ -67,7 +67,7 @@
         reviewerId: 19,
         reviewedListing_id: 29,
         body: "this was the best treehouse I have ever stayed in!" 
-      }
+      },
       47: {
         id: 47,
         reviewerId: 27,
@@ -87,8 +87,8 @@
   },
 
   errors: {
-    login: ["Incorrect username or password"]
-    signup: ["Password does not meet the minimum requirement"]
+    login: ["Incorrect username or password"],
+    signup: ["Password does not meet the minimum requirement"],
     form: ["Can not submit with blank field"]
   }
 
